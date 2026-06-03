@@ -10,3 +10,5 @@ apps/web/.env.local
 apps/web/.vercel/
 supabase/.temp/
 .DS_Store
+
+.vercel
