@@ -1,0 +1,29 @@
+{
+  "name": "juriasap-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "worker:dev": "tsx watch worker/src/index.ts",
+    "worker:start": "tsx worker/src/index.ts",
+    "worker:once": "tsx worker/src/index.ts --once",
+    "stj:validate": "tsx worker/src/scripts/validate-stj-registro.ts",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.50.2",
+    "cheerio": "^1.0.0",
+    "html-entities": "^2.5.2",
+    "pdf-parse": "^1.1.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/pdf-parse": "^1.1.5",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
